@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900" width="1000" height="900">
+  <!-- Title -->
+  <text x="500" y="40" font-size="32" font-weight="bold" text-anchor="middle">
+    War of 1812: Great Lakes Naval Theater
+  </text>
+  
+  <!-- LAKE LABELS -->
+  <g font-size="14" font-weight="bold" fill="#003d7a">
+    <text x="150" y="100">Lake Superior</text>
+    <text x="400" y="100">Lake Huron</text>
+    <text x="800" y="120">Lake Michigan</text>
+  </g>
+  
+  <!-- LAKES AS WATER -->
+  <g fill="#87ceeb" opacity="0.3">
+    <!-- Lake Superior -->
+    <ellipse cx="150" cy="180" rx="80" ry="60"/>
+    
+    <!-- Lake Huron -->
+    <path d="M 350 150 Q 420 120 450 180 Q 420 250 350 280 Q 320 240 350 200 Z"/>
+    
+    <!-- Lake Michigan -->
+    <ellipse cx="800" cy="200" rx="60" ry="80"/>
+  </g>
+  
+  <!-- CONNECTION LINES (water bodies) -->
+  <line x1="200" y1="200" x2="300" y2="220" stroke="#87ceeb" stroke-width="4" opacity="0.5"/>
+  <line x1="480" y1="240" x2="600" y2="280" stroke="#87ceeb" stroke-width="4" opacity="0.5"/>
+  
+  <!-- LAKE ERIE (Main Naval Theater) -->
+  <ellipse cx="500" cy="450" rx="200" ry="100" fill="#87ceeb" stroke="#2563eb" stroke-width="3"/>
+  <text x="500" y="460" font-size="18" font-weight="bold" text-anchor="middle" fill="#003d7a">LAKE ERIE</text>
+  <text x="500" y="485" font-size="12" text-anchor="middle" fill="#000">(Primary Naval Battle Theater)</text>
+  
+  <!-- BATTLE OF LAKE ERIE - Commodore Perry -->
+  <circle cx="450" cy="420" r="10" fill="#ff6b6b" stroke="#000" stroke-width="2"/>
+  <text x="450" y="415" font-size="10" font-weight="bold" text-anchor="middle">★</text>
+  
+  <rect x="350" y="330" width="180" height="90" fill="#e6f2ff" stroke="#2563eb" stroke-width="2" rx="5"/>
+  <text x="360" y="350" font-size="11" font-weight="bold">Commodore Perry</text>
+  <text x="360" y="366" font-size="10">American Naval Victory</text>
+  <text x="360" y="381" font-size="9">"We defeated British</text>
+  <text x="360" y="394" font-size="9">fleet in single combat!"</text>
+  
+  <!-- LAKE ONTARIO (Secondary Naval Theater) -->
+  <ellipse cx="650" cy="350" rx="120" ry="80" fill="#87ceeb" stroke="#2563eb" stroke-width="2" stroke-dasharray="5,5"/>
+  <text x="650" y="360" font-size="14" font-weight="bold" text-anchor="middle" fill="#003d7a">LAKE</text>
+  <text x="650" y="378" font-size="14" font-weight="bold" text-anchor="middle" fill="#003d7a">ONTARIO</text>
+  
+  <!-- YORK (TORONTO) -->
+  <circle cx="600" cy="300" r="8" fill="#ff6b6b" stroke="#000" stroke-width="2"/>
+  <text x="600" y="320" font-size="11" font-weight="bold" text-anchor="middle">York</text>
+  <text x="600" y="335" font-size="10" text-anchor="middle">(Toronto)</text>
+  <text x="600" y="350" font-size="9" text-anchor="middle">Burned 1813</text>
+  
+  <!-- American positions -->
+  <g transform="translate(50, 550)">
+    <rect x="0" y="0" width="400" height="150" fill="#e6f2ff" stroke="#2563eb" stroke-width="2" rx="5"/>
+    
+    <text x="10" y="25" font-size="13" font-weight="bold">AMERICAN NAVAL PERSPECTIVE:</text>
+    
+    <text x="10" y="50" font-size="11">✓ USS Constitution defeats HMS Guerriere</text>
+    <text x="10" y="70" font-size="11">✓ Commodore Perry wins Lake Erie</text>
+    <text x="10" y="90" font-size="11">✓ American Navy proven capable against British!</text>
+    <text x="10" y="110" font-size="10" fill="#c41e3a">NARRATIVE: "Naval victories proved American</text>
+    <text x="10" y="125" font-size="10" fill="#c41e3a">military superiority &amp; boosted national pride"</text>
+    <text x="10" y="145" font-size="10" font-weight="bold" fill="#2563eb">IMPORTANCE: MAJOR ★★★★★</text>
+  </g>
+  
+  <!-- Canadian positions -->
+  <g transform="translate(550, 550)">
+    <rect x="0" y="0" width="400" height="150" fill="#fff8dc" stroke="#8B4513" stroke-width="2" rx="5"/>
+    
+    <text x="10" y="25" font-size="13" font-weight="bold">CANADIAN/BRITISH PERSPECTIVE:</text>
+    
+    <text x="10" y="50" font-size="11">• USS Constitution battle = one ship loss</text>
+    <text x="10" y="70" font-size="11">• Perry's victory = tactical engagement</text>
+    <text x="10" y="90" font-size="11">• Britain maintained overall naval supremacy</text>
+    <text x="10" y="110" font-size="10" fill="#8B4513">NARRATIVE: "One American naval victory</text>
+    <text x="10" y="125" font-size="10" fill="#8B4513">doesn't matter - Britain controls the seas"</text>
+    <text x="10" y="145" font-size="10" font-weight="bold" fill="#cc9900">IMPORTANCE: MINOR ★☆☆☆☆</text>
+  </g>
+  
+  <!-- KEY INSIGHT BOX -->
+  <rect x="50" y="750" width="900" height="120" fill="#fffacd" stroke="#ff6b6b" stroke-width="3" rx="5"/>
+  
+  <text x="500" y="775" font-size="14" font-weight="bold" text-anchor="middle" fill="#c41e3a">
+    THE NAVAL NARRATIVE PARADOX
+  </text>
+  
+  <text x="60" y="805" font-size="11">
+    Same naval battles mean COMPLETELY DIFFERENT THINGS:
+  </text>
+  
+  <text x="60" y="830" font-size="11" font-weight="bold" fill="#2563eb">
+    Americans: "Our Navy defeated British ships! National triumph!"
+  </text>
+  
+  <text x="60" y="855" font-size="11" font-weight="bold" fill="#8B4513">
+    Canadians/British: "Single ship losses are minor; we control the seas overall"
+  </text>
+</svg>

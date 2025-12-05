@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700">
+  <!-- Title -->
+  <text x="500" y="40" font-size="28" font-weight="bold" text-anchor="middle">
+    War of 1812: Casualty Comparison
+  </text>
+  
+  <!-- Legend -->
+  <g transform="translate(50, 60)">
+    <rect x="0" y="0" width="200" height="80" fill="#f5f5f5" stroke="#333" stroke-width="1" rx="3"/>
+    <rect x="10" y="10" width="20" height="20" fill="#ff6b6b"/>
+    <text x="40" y="25" font-size="12">Americans</text>
+    
+    <rect x="10" y="40" width="20" height="20" fill="#ffd93d"/>
+    <text x="40" y="55" font-size="12">British/Canadian</text>
+    
+    <rect x="10" y="70" width="20" height="20" fill="#9370db"/>
+    <text x="40" y="85" font-size="12">Indigenous Nations</text>
+  </g>
+  
+  <!-- Y-Axis Label -->
+  <text x="20" y="200" font-size="12" text-anchor="middle" writing-mode="tb">Casualties</text>
+  
+  <!-- X-Axis -->
+  <line x1="60" y1="600" x2="950" y2="600" stroke="#333" stroke-width="2"/>
+  
+  <!-- Y-Axis -->
+  <line x1="60" y1="100" x2="60" y2="600" stroke="#333" stroke-width="2"/>
+  
+  <!-- Y-Axis scale markers and labels -->
+  <g font-size="11">
+    <!-- 0 -->
+    <line x1="55" y1="600" x2="60" y2="600"/>
+    <text x="45" y="605" text-anchor="end">0</text>
+    
+    <!-- 5,000 -->
+    <line x1="55" y1="500" x2="60" y2="500"/>
+    <text x="45" y="505" text-anchor="end">5k</text>
+    
+    <!-- 10,000 -->
+    <line x1="55" y1="400" x2="60" y2="400"/>
+    <text x="45" y="405" text-anchor="end">10k</text>
+    
+    <!-- 15,000 -->
+    <line x1="55" y1="300" x2="60" y2="300"/>
+    <text x="45" y="305" text-anchor="end">15k</text>
+    
+    <!-- 20,000 -->
+    <line x1="55" y1="200" x2="60" y2="200"/>
+    <text x="45" y="205" text-anchor="end">20k</text>
+  </g>
+  
+  <!-- AMERICANS: 17,760 total -->
+  <rect x="150" y="245" width="80" height="355" fill="#ff6b6b" stroke="#c41e3a" stroke-width="2"/>
+  <text x="190" y="620" font-size="12" font-weight="bold" text-anchor="middle">Americans</text>
+  <text x="190" y="640" font-size="11" text-anchor="middle">17,760</text>
+  
+  <!-- Americans breakdown -->
+  <g font-size="9" fill="#fff">
+    <text x="160" y="350" font-weight="bold">Killed: 2,260</text>
+    <text x="160" y="380" font-weight="bold">Disease: 7,000</text>
+    <text x="160" y="410" font-weight="bold">Wounded: 4,500</text>
+    <text x="160" y="440" font-weight="bold">Missing: 4,000</text>
+  </g>
+  
+  <!-- BRITISH/CANADIAN: 6,100 total -->
+  <rect x="350" y="470" width="80" height="130" fill="#ffd93d" stroke="#cc9900" stroke-width="2"/>
+  <text x="390" y="620" font-size="12" font-weight="bold" text-anchor="middle">British/</text>
+  <text x="390" y="635" font-size="12" font-weight="bold" text-anchor="middle">Canadian</text>
+  <text x="390" y="655" font-size="11" text-anchor="middle">6,100</text>
+  
+  <!-- British/Canadian breakdown -->
+  <g font-size="9" fill="#000">
+    <text x="360" y="520" font-weight="bold">Killed: 1,600</text>
+    <text x="360" y="540" font-weight="bold">Disease: 3,000</text>
+    <text x="360" y="560" font-weight="bold">Wounded: 1,000</text>
+  </g>
+  
+  <!-- INDIGENOUS: ~1,000 -->
+  <rect x="550" y="550" width="80" height="50" fill="#9370db" stroke="#663399" stroke-width="2"/>
+  <text x="590" y="620" font-size="12" font-weight="bold" text-anchor="middle">Indigenous</text>
+  <text x="590" y="640" font-size="12" font-weight="bold" text-anchor="middle">Nations</text>
+  <text x="590" y="660" font-size="11" text-anchor="middle">~1,000</text>
+  
+  <!-- Comparison text boxes -->
+  <g transform="translate(700, 100)">
+    <rect x="0" y="0" width="250" height="500" fill="#f5f5f5" stroke="#333" stroke-width="2" rx="5"/>
+    
+    <text x="10" y="25" font-size="13" font-weight="bold">KEY INSIGHTS:</text>
+    
+    <text x="10" y="55" font-size="11" font-weight="bold">American vs. Allied</text>
+    <text x="10" y="70" font-size="10">Casualties Ratio:</text>
+    <text x="10" y="85" font-size="10">3:1 (Americans</text>
+    <text x="10" y="100" font-size="10">3x higher)</text>
+    
+    <line x="10" y="115" x="240" y="115" stroke="#ccc"/>
+    
+    <text x="10" y="140" font-size="11" font-weight="bold">Why?</text>
+    <text x="10" y="155" font-size="10">• Americans attacked</text>
+    <text x="10" y="170" font-size="10">(offensive = higher</text>
+    <text x="10" y="185" font-size="10">casualties)</text>
+    <text x="10" y="200" font-size="10">• British defending</text>
+    <text x="10" y="215" font-size="10">(defensive advantage)</text>
+    
+    <line x="10" y="230" x="240" y="230" stroke="#ccc"/>
+    
+    <text x="10" y="255" font-size="11" font-weight="bold">Narratives:</text>
+    <text x="10" y="270" font-size="10" fill="#c41e3a">Americans: "We paid</text>
+    <text x="10" y="285" font-size="10" fill="#c41e3a">a heavy price but</text>
+    <text x="10" y="300" font-size="10" fill="#c41e3a">proved ourselves"</text>
+    
+    <text x="10" y="325" font-size="10" fill="#cc9900">Canadians: "We</text>
+    <text x="10" y="340" font-size="10" fill="#cc9900">defended efficiently</text>
+    <text x="10" y="355" font-size="10" fill="#cc9900">despite fewer</text>
+    <text x="10" y="370" font-size="10" fill="#cc9900">resources"</text>
+    
+    <line x="10" y="385" x="240" y="385" stroke="#ccc"/>
+    
+    <text x="10" y="410" font-size="10" fill="#9370db">Indigenous:</text>
+    <text x="10" y="425" font-size="10" fill="#9370db">Often undercounted</text>
+    <text x="10" y="440" font-size="10" fill="#9370db">in official histories</text>
+    <text x="10" y="455" font-size="10" fill="#9370db">(actual number</text>
+    <text x="10" y="470" font-size="10" fill="#9370db">likely higher)</text>
+  </g>
+  
+  <!-- Total casualties note -->
+  <rect x="50" y="650" width="900" height="35" fill="#fffacd" stroke="#c41e3a" stroke-width="2" rx="3"/>
+  <text x="500" y="672" font-size="12" text-anchor="middle" font-weight="bold">
+    TOTAL WAR CASUALTIES: ~24,860 (Americans took 71% of total casualties)
+  </text>
+</svg>
